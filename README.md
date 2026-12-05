@@ -7,6 +7,8 @@ A design skill for generating minimalist Japanese Showa-era retro posters, inspi
 The goal is not simply to create something that looks Japanese, but to reproduce the visual language of classic Japanese graphic design.
 
 ---
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/f8a48830-5e89-4c1a-bfda-55393ab07f72" />
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/909937f5-e0ed-4eb0-b384-49c52ad97d91" />
 
 ## ✨ Features
 
